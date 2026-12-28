@@ -12,3 +12,5 @@ wheels/
 data/
 artifacts/
 .env
+
+.DS_Store
